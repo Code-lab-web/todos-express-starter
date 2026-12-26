@@ -21,7 +21,7 @@
     "leaflet": "^1.9.4",
     "localforage": "^1.10.0",
     "match-sorter": "^8.1.0",
-    "mongodb": "^7.9.1",
+    "mongodb": "^7.8.0",
     "node.js": "0.0.1-security",
     "ol": "^10.6.1",
     "passport": "^0.7.0",
